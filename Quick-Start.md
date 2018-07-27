@@ -25,4 +25,12 @@ You might need to install python modules using something similar to the followin
 python -m pip install pandas
 ```
 
+After you run `prepare_flood_events_table.py` you should have `flood_events.csv` file in `data`
+
+```
+ls -ltr ../data/
+
+-rw-r--r--  1 jenchang  staff   119K Jul 27 09:43 flood_events.csv
+```
+
  
