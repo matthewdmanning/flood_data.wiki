@@ -42,4 +42,12 @@ ls -ltr ../data/
 -rw-r--r--  1 jenchang  staff   536K Jul 26 14:45 for_model_avgs.csv
 ```
 
+```
+Rscript 
+ls -ltr ../data/
+-rw-r--r--  1 jenchang  staff   1.6M Jul 26 14:56 rf_out_train.csv
+-rw-r--r--  1 jenchang  staff   677K Jul 26 14:56 rf_out_test.csv
+-rw-r--r--  1 jenchang  staff   1.5M Jul 26 14:56 poisson_out_train.csv
+-rw-r--r--  1 jenchang  staff   672K Jul 26 14:56 poisson_out_test.csv
+```
 
