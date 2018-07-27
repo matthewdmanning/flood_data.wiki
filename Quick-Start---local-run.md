@@ -75,3 +75,17 @@ ls -ltr ../data/
 -rw-r--r--  1 jenchang  staff   1.5M Jul 26 14:56 poisson_out_train.csv
 -rw-r--r--  1 jenchang  staff   672K Jul 26 14:56 poisson_out_test.csv
 ```
+
+Run the last python script. Note that it has an argument `out`.
+
+```
+python plot_count_model_results.py out
+ls -ltr ../data/*.png
+
+-rw-r--r--@ 1 jenchang  staff    87K Jul 27 09:49 ../data/results_poisson_out.png
+-rw-r--r--@ 1 jenchang  staff    86K Jul 27 09:49 ../data/results_rf_out.png
+-rw-r--r--@ 1 jenchang  staff   138K Jul 27 09:49 ../data/out_results_together.png
+```
+
+You can open the png to see the plots.
+
