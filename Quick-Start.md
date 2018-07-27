@@ -33,4 +33,13 @@ ls -ltr ../data/
 -rw-r--r--  1 jenchang  staff   119K Jul 27 09:43 flood_events.csv
 ```
 
- 
+If that runs, then run the following
+
+```
+python by_event_for_model.py
+ls -ltr ../data/
+
+-rw-r--r--  1 jenchang  staff   536K Jul 26 14:45 for_model_avgs.csv
+```
+
+
