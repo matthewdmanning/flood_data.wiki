@@ -43,7 +43,7 @@ ls -ltr ../data/
 ```
 
 ```
-Rscript 
+Rscript model_flood_counts_rf_ps_cln.r
 ls -ltr ../data/
 -rw-r--r--  1 jenchang  staff   1.6M Jul 26 14:56 rf_out_train.csv
 -rw-r--r--  1 jenchang  staff   677K Jul 26 14:56 rf_out_test.csv
@@ -51,3 +51,27 @@ ls -ltr ../data/
 -rw-r--r--  1 jenchang  staff   672K Jul 26 14:56 poisson_out_test.csv
 ```
 
+You may need to install R libraries (caret and randomForest). Run R interactively to install R libraries
+
+```
+R
+```
+
+From inside the R session run 
+
+```
+install.packages("caret")
+install.packages("randomForest")
+```
+
+Then run Rscript again
+
+```
+Rscript model_flood_counts_rf_ps_cln.r
+ls -ltr ../data/
+
+-rw-r--r--  1 jenchang  staff   1.6M Jul 26 14:56 rf_out_train.csv
+-rw-r--r--  1 jenchang  staff   677K Jul 26 14:56 rf_out_test.csv
+-rw-r--r--  1 jenchang  staff   1.5M Jul 26 14:56 poisson_out_train.csv
+-rw-r--r--  1 jenchang  staff   672K Jul 26 14:56 poisson_out_test.csv
+```
